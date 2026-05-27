@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sagheer Ahmed
 
-<!--
-**SagheerDBA/SagheerDBA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SQL Server DBA based in Virginia. I work with SQL Server 2012 through 2022 across 200+ instances - Always On Availability Groups, Windows Failover Clustering, backup strategy, and performance tuning.
 
-Here are some ideas to get you started:
+I use PowerShell and dbatools heavily for automation. Lately I have been building AI-assisted tools using Claude Code and Codex to handle the repetitive parts of DBA work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- SQL Server (2012-2022), AOAG, WSFC, FCI
+- PowerShell 5.1, dbatools
+- Claude Code, Codex
+- Windows Server, Active Directory
+
+## Writing
+
+I write about SQL Server and automation at [sagheerahmed.com](https://sagheerahmed.com)
+
